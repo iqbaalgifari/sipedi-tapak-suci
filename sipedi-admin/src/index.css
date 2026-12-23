@@ -1,0 +1,227 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --color-brand: #0b75e8;
+  --color-page: #eef2fb;
+}
+
+/* Default nilai token personalisasi (Hitam Putih default) */
+:root {
+  --admin-page-bg: #eef2fb;
+  --admin-surface-bg: #ffffff;
+  --admin-sidebar-bg: #ffffff;
+  --admin-text-primary: #0f172a;
+  --admin-text-secondary: #64748b;
+  --admin-border: #e2e8f0;
+  --admin-nav-text: #64748b;
+  --admin-nav-hover-bg: #f1f5f9;
+  --admin-nav-active-bg: #000000;
+  --admin-nav-active-text: #ffffff;
+  --admin-btn-bg: #000000;
+  --admin-btn-text: #ffffff;
+  --admin-hero-from: #262626;
+  --admin-hero-to: #000000;
+  --admin-hero-text: #ffffff;
+  --admin-accent: #0b75e8;
+  --admin-chart-bar: #171717;
+  --admin-tanding-from: #0f766e;
+  --admin-tanding-to: #042f2e;
+  --admin-seni-from: #d97706;
+  --admin-seni-to: #431407;
+}
+
+@media print {
+  .admin-print-hide {
+    display: none !important;
+  }
+  .admin-theme-scope {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+}
+
+/* Saat pelatih mengubah warna dari default Hitam Putih, terapkan seluruh token secara dinamis */
+html[data-admin-customized="true"] {
+  --color-page: var(--admin-page-bg);
+  --color-brand: var(--admin-accent);
+  --color-slate-900: var(--admin-text-primary);
+  --color-slate-800: color-mix(in srgb, var(--admin-text-primary) 90%, var(--admin-surface-bg));
+  --color-slate-700: color-mix(in srgb, var(--admin-text-primary) 80%, var(--admin-surface-bg));
+  --color-slate-600: var(--admin-text-secondary);
+  --color-slate-500: color-mix(in srgb, var(--admin-text-secondary) 88%, var(--admin-surface-bg));
+  --color-slate-400: color-mix(in srgb, var(--admin-text-secondary) 70%, var(--admin-surface-bg));
+  --color-slate-300: color-mix(in srgb, var(--admin-text-secondary) 45%, var(--admin-surface-bg));
+  --color-slate-200: var(--admin-border);
+  --color-slate-100: color-mix(in srgb, var(--admin-surface-bg) 92%, var(--admin-text-primary));
+  --color-slate-50: color-mix(in srgb, var(--admin-surface-bg) 96%, var(--admin-text-primary));
+  --color-gray-900: var(--admin-text-primary);
+  --color-gray-800: color-mix(in srgb, var(--admin-text-primary) 90%, var(--admin-surface-bg));
+  --color-gray-600: var(--admin-text-secondary);
+  --color-gray-500: color-mix(in srgb, var(--admin-text-secondary) 88%, var(--admin-surface-bg));
+  --color-gray-400: color-mix(in srgb, var(--admin-text-secondary) 70%, var(--admin-surface-bg));
+  --color-gray-300: color-mix(in srgb, var(--admin-text-secondary) 45%, var(--admin-surface-bg));
+  --color-gray-200: var(--admin-border);
+  --color-gray-50: color-mix(in srgb, var(--admin-surface-bg) 96%, var(--admin-text-primary));
+}
+
+html[data-admin-customized="true"] .admin-theme-scope .bg-white:not(.admin-hero-cta):not(.admin-keep-light) {
+  background-color: var(--admin-surface-bg);
+}
+
+html[data-admin-customized="true"] .admin-theme-scope .admin-keep-light {
+  background-color: #ffffff;
+  color: #0f172a;
+}
+
+html[data-admin-customized="true"] .admin-theme-scope .hover\:bg-white:hover {
+  background-color: #ffffff;
+}
+
+html[data-admin-customized="true"] .admin-theme-scope .hover\:text-black:hover {
+  color: #000000;
+}
+
+html[data-admin-customized="true"] .admin-theme-scope input,
+html[data-admin-customized="true"] .admin-theme-scope select,
+html[data-admin-customized="true"] .admin-theme-scope textarea {
+  color: var(--admin-text-primary);
+  border-color: var(--admin-border);
+}
+
+html[data-admin-customized="true"] .admin-theme-scope input[type="date"]::-webkit-calendar-picker-indicator,
+html[data-admin-customized="true"] .admin-theme-scope input[type="time"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+}
+
+html[data-admin-dark="true"] .admin-theme-scope input[type="date"]::-webkit-calendar-picker-indicator,
+html[data-admin-dark="true"] .admin-theme-scope input[type="time"]::-webkit-calendar-picker-indicator {
+  filter: invert(0.92) brightness(1.1);
+}
+
+html[data-admin-customized="true"] .admin-theme-scope select option {
+  background-color: var(--admin-surface-bg);
+  color: var(--admin-text-primary);
+}
+
+/* Tombol utama & elemen aktif yang memakai utilitas bg-black / bg-slate-900 + text-white */
+html[data-admin-customized="true"] .admin-theme-scope .bg-black:not(video):not(.admin-hero-card):not(.admin-keep-black),
+html[data-admin-customized="true"] .admin-theme-scope .bg-slate-900.text-white {
+  background-color: var(--admin-btn-bg);
+  color: var(--admin-btn-text);
+}
+
+html[data-admin-customized="true"] .admin-theme-scope .bg-black:not(video):not(.admin-hero-card):not(.admin-keep-black) *,
+html[data-admin-customized="true"] .admin-theme-scope .bg-slate-900.text-white * {
+  border-color: color-mix(in srgb, var(--admin-btn-text) 25%, transparent);
+}
+
+html[data-admin-customized="true"] .admin-theme-scope .bg-black:not(video):not(.admin-hero-card):not(.admin-keep-black) .text-slate-900,
+html[data-admin-customized="true"] .admin-theme-scope .bg-black:not(video):not(.admin-hero-card):not(.admin-keep-black) .text-slate-700 {
+  color: var(--admin-btn-text);
+}
+
+html[data-admin-customized="true"] .admin-theme-scope .bg-black:not(video):not(.admin-hero-card):not(.admin-keep-black) .text-white\/70 {
+  color: color-mix(in srgb, var(--admin-btn-text) 72%, transparent);
+}
+
+html[data-admin-customized="true"] .admin-theme-scope .bg-black:not(video):not(.admin-hero-card):not(.admin-keep-black):hover {
+  background-color: color-mix(in srgb, var(--admin-btn-bg) 88%, var(--admin-btn-text));
+}
+
+/* Penyesuaian badge pastel agar tetap nyaman di mode latar gelap */
+html[data-admin-dark="true"] .admin-theme-scope .bg-rose-50\/40 {
+  background-color: rgba(244, 63, 94, 0.12);
+  border-color: rgba(244, 63, 94, 0.35);
+}
+
+html[data-admin-dark="true"] .admin-theme-scope .bg-teal-50\/40 {
+  background-color: rgba(20, 184, 166, 0.12);
+  border-color: rgba(20, 184, 166, 0.35);
+}
+
+html[data-admin-customized="true"] .admin-theme-scope .group:hover .group-hover\:bg-black {
+  background-color: var(--admin-btn-bg);
+}
+
+html[data-admin-customized="true"] .admin-theme-scope .group:hover .group-hover\:text-white {
+  color: var(--admin-btn-text);
+}
+
+/* Kartu hero & ringkasan gelap */
+html[data-admin-customized="true"] .admin-theme-scope .admin-hero-card,
+html[data-admin-customized="true"] .admin-theme-scope .from-neutral-800.to-black {
+  background-image: linear-gradient(to bottom right, var(--admin-hero-from), var(--admin-hero-to));
+  color: var(--admin-hero-text);
+}
+
+html[data-admin-customized="true"] .admin-theme-scope .from-neutral-800.to-black .text-white\/70,
+html[data-admin-customized="true"] .admin-theme-scope .admin-hero-card .text-white\/70 {
+  color: color-mix(in srgb, var(--admin-hero-text) 72%, transparent);
+}
+
+html[data-admin-customized="true"] .admin-theme-scope .from-neutral-800.to-black .text-white\/60,
+html[data-admin-customized="true"] .admin-theme-scope .admin-hero-card .text-white\/60 {
+  color: color-mix(in srgb, var(--admin-hero-text) 62%, transparent);
+}
+
+html[data-admin-customized="true"] .admin-theme-scope .from-neutral-800.to-black .text-white\/50,
+html[data-admin-customized="true"] .admin-theme-scope .admin-hero-card .text-white\/50 {
+  color: color-mix(in srgb, var(--admin-hero-text) 52%, transparent);
+}
+
+html[data-admin-customized="true"] .admin-theme-scope .from-neutral-800.to-black .bg-white\/10,
+html[data-admin-customized="true"] .admin-theme-scope .admin-hero-card .bg-white\/10 {
+  background-color: color-mix(in srgb, var(--admin-hero-text) 12%, transparent);
+}
+
+html[data-admin-customized="true"] .admin-theme-scope .from-neutral-800.to-black .bg-white\/15,
+html[data-admin-customized="true"] .admin-theme-scope .admin-hero-card .bg-white\/15 {
+  background-color: color-mix(in srgb, var(--admin-hero-text) 18%, transparent);
+}
+
+/* Navigasi sidebar */
+.admin-sidebar-surface {
+  background-color: var(--admin-sidebar-bg);
+}
+
+.admin-nav-item {
+  color: var(--admin-nav-text);
+}
+
+.admin-nav-item:hover {
+  background-color: var(--admin-nav-hover-bg);
+  color: var(--admin-text-primary);
+}
+
+.admin-nav-item-active {
+  background-color: var(--admin-nav-active-bg);
+  color: var(--admin-nav-active-text);
+}
+
+.admin-nav-item-active:hover {
+  background-color: var(--admin-nav-active-bg);
+  color: var(--admin-nav-active-text);
+}
+
+/* Navbar top bar widgets */
+.admin-navbar-surface {
+  background-color: var(--admin-sidebar-bg);
+  color: var(--admin-text-primary);
+}
+
+/* Tombol CTA di dalam hero card */
+.admin-hero-cta {
+  background-color: var(--admin-hero-text);
+  color: var(--admin-hero-to);
+}
+
+.admin-hero-cta:hover {
+  background-color: color-mix(in srgb, var(--admin-hero-text) 90%, transparent);
+}
+
+.admin-pagination-active,
+.admin-pagination-active:hover {
+  background-color: var(--admin-btn-bg) !important;
+  color: var(--admin-btn-text) !important;
+}

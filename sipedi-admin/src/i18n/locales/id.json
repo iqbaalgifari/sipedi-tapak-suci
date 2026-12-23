@@ -1,0 +1,189 @@
+{
+  "format": {
+    "min": "menit",
+    "hour": "jam",
+    "compactMin": "{{count}}mnt",
+    "compactHour": "{{hours}}j{{mins}}",
+    "today": "hari ini",
+    "yesterday": "kemarin",
+    "daysAgo_other": "{{count}} hari lalu"
+  },
+  "navbar": {
+    "openMenu": "Buka menu",
+    "profile": "Profil",
+    "adminFallback": "Pelatih"
+  },
+  "ui": {
+    "breadcrumb": "Jejak navigasi",
+    "edit": "Ubah {{name}}",
+    "deleteName": "Hapus {{name}}",
+    "delete": "Hapus",
+    "deleting": "Menghapus...",
+    "open": "Buka {{name}}",
+    "play": "Putar {{name}}",
+    "copyLink": "Salin tautan {{name}}",
+    "copy": "Salin tautan",
+    "copied": "Tersalin!"
+  },
+  "pageState": {
+    "notLoaded": "Halaman ini tidak dapat dimuat.",
+    "mayBeDeleted": "Mungkin data sudah dihapus."
+  },
+  "pagination": {
+    "showing": "Menampilkan {{from}}–{{to}} dari {{total}}",
+    "rowsPerPage": "Baris per halaman"
+  },
+  "imagePicker": {
+    "change": "Ganti gambar",
+    "choose": "Pilih gambar",
+    "removeSelected": "Hapus gambar terpilih",
+    "optional": "Opsional",
+    "removeCurrent": "Hapus gambar saat ini",
+    "keepCurrent": "Pertahankan gambar saat ini"
+  },
+  "videoPicker": {
+    "none": "Belum ada video dipilih",
+    "change": "Ganti video",
+    "choose": "Pilih video",
+    "removeSelected": "Hapus yang dipilih",
+    "optional": "Opsional",
+    "removeCurrent": "Hapus video saat ini",
+    "keepCurrent": "Pertahankan video saat ini"
+  },
+  "measureField": {
+    "target": "Target (pilih salah satu)",
+    "group": "Target gerakan",
+    "repetition": { "label": "Repetisi", "placeholder": "mis. 12" },
+    "countdown": { "label": "Hitung mundur (detik)", "placeholder": "mis. 30" },
+    "distance": { "label": "Jarak (meter)", "placeholder": "mis. 100" }
+  },
+  "exerciseCard": {
+    "reps": "Repetisi",
+    "seconds": "Detik",
+    "distance": "Jarak (m)",
+    "multiTarget": "Gerakan ini memiliki lebih dari satu target. Menyimpan hanya akan mempertahankan target yang dipilih di atas.",
+    "deleteTitle": "Hapus “{{name}}”?",
+    "deleteHint": "Gambar dan videonya ikut terhapus, dan tindakan ini tidak dapat dibatalkan.",
+    "noTargets": "Belum ada target"
+  },
+  "trainingCard": {
+    "estimatedShort": "Perkiraan (menit)",
+    "estTitle": "Perkiraan waktu untuk menyelesaikan latihan ini",
+    "deleteTitle": "Hapus “{{name}}”?",
+    "deleteHint": "Gerakan beserta file-nya juga ikut terhapus, dan tindakan ini tidak dapat dibatalkan."
+  },
+  "search": {
+    "label": "Cari kelas, jurnal, latihan, gerakan, dan pengguna",
+    "placeholder": "Cari kelas, jurnal, latihan, atau pengguna...",
+    "minChars": "Ketik minimal {{min}} karakter untuk mencari.",
+    "failed": "Pencarian gagal.",
+    "searching": "Mencari...",
+    "noResults": "Tidak ada hasil untuk “{{q}}”",
+    "noResultsHint": "Periksa ejaan, atau cari dengan nama yang lebih singkat atau email.",
+    "results": "Hasil pencarian",
+    "showing": "Menampilkan {{shown}} dari {{total}}"
+  },
+  "notifications": {
+    "title": "Notifikasi",
+    "ariaUnread": "Notifikasi, {{count}} belum dibaca",
+    "unread": "{{count}} belum dibaca",
+    "allCaughtUp": "Semua sudah dibaca",
+    "markAll": "Tandai semua sudah dibaca",
+    "alertPrompt": "Aktifkan notifikasi browser saat ada aktivitas baru.",
+    "turnOn": "Aktifkan",
+    "blocked": "Notifikasi browser diblokir. Izinkan notifikasi di pengaturan browser Anda.",
+    "loading": "Memuat notifikasi...",
+    "loadFailed": "Notifikasi tidak dapat dimuat.",
+    "empty": "Belum ada notifikasi",
+    "emptyHint": "Aktivitas terbaru pelatih & atlet akan muncul di sini.",
+    "older": "Tampilkan yang lebih lama",
+    "justNow": "baru saja"
+  },
+  "common": {
+    "email": "Email",
+    "backToLogin": "Kembali ke halaman masuk",
+    "cancel": "Batal",
+    "saveChanges": "Simpan perubahan",
+    "tryAgain": "Coba lagi",
+    "saving": "Menyimpan...",
+    "sending": "Mengirim...",
+    "pleaseWait": "Mohon tunggu...",
+    "addAnother": "Tambah baris lain",
+    "name": "Nama",
+    "description": "Deskripsi",
+    "profile": "Profil",
+    "users": "Pengguna",
+    "trainingNotFound": "Latihan tidak ditemukan.",
+    "userNotFound": "Pengguna tidak ditemukan.",
+    "backToUsers": "Kembali ke daftar pengguna",
+    "checkConnection": "Periksa koneksi Anda lalu coba lagi.",
+    "tryKeyword": "Coba kata kunci lain."
+  },
+  "validation": {
+    "emailRequired": "Email wajib diisi",
+    "emailInvalid": "Masukkan alamat email yang valid",
+    "passwordRequired": "Kata sandi wajib diisi",
+    "passwordMin": "Kata sandi minimal 8 karakter",
+    "confirmRequired": "Harap konfirmasi kata sandi Anda",
+    "passwordMismatch": "Kata sandi tidak cocok",
+    "nameRequired": "Nama wajib diisi",
+    "descriptionRequired": "Deskripsi wajib diisi",
+    "descriptionMax": "Deskripsi maksimal 255 karakter",
+    "nameDuplicateRow": "Baris lain memakai nama ini",
+    "trainingNameExists": "Latihan dengan nama ini sudah ada",
+    "newEmailRequired": "Email baru wajib diisi",
+    "emailSame": "Ini sudah menjadi email Anda saat ini",
+    "otpLength": "Masukkan kode {{length}} digit",
+    "oldPasswordRequired": "Masukkan kata sandi Anda saat ini",
+    "newPasswordRequired": "Masukkan kata sandi baru",
+    "passwordSame": "Kata sandi baru harus berbeda dari yang sekarang",
+    "confirmNewRequired": "Konfirmasi kata sandi baru Anda",
+    "usernameRequired": "Nama pengguna wajib diisi"
+  },
+  "plural": {
+    "training_other": "{{count}} latihan",
+    "exercise_other": "{{count}} gerakan",
+    "day_other": "{{count}} hari",
+    "session_other": "{{count}} sesi",
+    "user_other": "{{count}} pengguna"
+  },
+  "days": {
+    "mon": "Sen",
+    "tue": "Sel",
+    "wed": "Rab",
+    "thu": "Kam",
+    "fri": "Jum",
+    "sat": "Sab",
+    "sun": "Min"
+  },
+  "dateFilter": {
+    "label": "Filter tanggal",
+    "defaultLabel": "Semua waktu (default)",
+    "pickHint": "Klik satu tanggal untuk melihat hari itu, atau klik tanggal kedua untuk rentang (maks. {{max}} hari).",
+    "pickEndHint": "1 tanggal dipilih. Klik Terapkan untuk hari ini, atau pilih tanggal lain (maks. {{max}} hari).",
+    "rangeSelectedHint": "{{count}} hari dipilih (maks. {{max}} hari).",
+    "maxRangeError": "Rentang tanggal maksimal {{max}} hari.",
+    "prevMonth": "Bulan sebelumnya",
+    "nextMonth": "Bulan berikutnya",
+    "today": "Hari ini",
+    "last7Days": "7 hari terakhir",
+    "last30Days": "30 hari terakhir",
+    "reset": "Reset",
+    "apply": "Terapkan",
+    "clearFilter": "Hapus filter tanggal",
+    "trainedDay": "Berlatih pada tanggal ini"
+  },
+  "completedList": {
+    "loadFailed": "Daftar ini tidak dapat dimuat."
+  },
+  "addExercise": {
+    "title": "Tambah Gerakan",
+    "rowTitle": "Gerakan {{n}}",
+    "remove": "Hapus gerakan {{n}}",
+    "saveOne": "Simpan gerakan",
+    "saveMany": "Simpan {{n}} gerakan",
+    "totalSize": "Total ukuran file {{total}}, sedangkan batasnya {{limit}} per penyimpanan. Kurangi file per unggahan.",
+    "uploading": "Mengunggah file... {{progress}}%",
+    "processing": "File diterima server dan sedang diproses. Mohon tunggu sebentar..."
+  }
+}

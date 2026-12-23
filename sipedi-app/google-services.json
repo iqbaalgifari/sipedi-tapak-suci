@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "966977467095",
+    "project_id": "tapaksuci-cc5ec",
+    "storage_bucket": "tapaksuci-cc5ec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:966977467095:android:5d71e7aaf344836779f692",
+        "android_client_info": {
+          "package_name": "com.sipedi.tapaksuci"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXZL72liR8dno8EAiZBiFAAud6CVN8uSY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

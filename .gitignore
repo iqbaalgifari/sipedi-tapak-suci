@@ -1,0 +1,23 @@
+# Rahasia
+*firebase-adminsdk*.json
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+!debug.keystore
+Assets
+
+# Dependensi dan hasil build
+node_modules/
+vendor/
+dist/
+build/
+.next/
+.expo/
+
+# Lainnya
+*.apk
+*.log
+.DS_Store
+*.docx

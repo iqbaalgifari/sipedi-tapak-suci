@@ -35,7 +35,7 @@ export default function CarouselMarquee() {
       </View>
 
       <Image
-        source={require("@/assets/images/boxing.jpg")}
+        source={require("@/assets/images/tapak-suci.jpg")}
         resizeMethod='resize'
         blurRadius={1}
         resizeMode='cover'

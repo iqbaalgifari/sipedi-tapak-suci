@@ -60,7 +60,7 @@ const dict: Record<string, string> = {
   "program.evaluation_label": "Evaluasi Pelatih",
   "search.blank": "Kolom pencarian tidak boleh kosong.",
   "search.empty_title": "Latihan tidak ditemukan",
-  "search.empty_message": "Latihan tidak ditemukan. Pastikan kata kunci latihan benar atau coba kata kunci lain.",
+  "search.empty_message": "Latihan tidak ditemukan. Pastikan anda terdaftar di jurnal kepelatihan untuk memulai latihan mandiri.",
   "start.ready": "Siap untuk Mulai",
   "start.rest": "Istirahat",
   "start.skip": "Lewati",

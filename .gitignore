@@ -6,7 +6,7 @@
 *.jks
 *.keystore
 !debug.keystore
-Assets
+/Assets/
 
 # Dependensi dan hasil build
 node_modules/

@@ -25,7 +25,7 @@
       },
       "env": {
         "APP_VARIANT": "preview",
-        "EXPO_PUBLIC_API_URL": "https://api.strikely.my.id/",
+        "EXPO_PUBLIC_API_URL": "https://apisipedi.strikely.my.id/",
         "EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID": "697377311542-nslphvourofa4j29e1pkbj6qbtgh91ho.apps.googleusercontent.com"
       }
     },
@@ -37,7 +37,7 @@
       },
       "env": {
         "APP_VARIANT": "production",
-        "EXPO_PUBLIC_API_URL": "https://api.strikely.my.id/",
+        "EXPO_PUBLIC_API_URL": "https://apisipedi.strikely.my.id/",
         "EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID": "697377311542-nslphvourofa4j29e1pkbj6qbtgh91ho.apps.googleusercontent.com"
       }
     }

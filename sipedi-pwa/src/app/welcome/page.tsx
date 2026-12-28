@@ -95,7 +95,7 @@ export default function WelcomePage() {
 
   return (
     <div className="relative mx-auto flex min-h-dvh w-full max-w-[430px] flex-col overflow-hidden bg-black text-white">
-      <img src="/images/boxing.jpg" alt="" className="absolute inset-0 h-full w-full object-cover" />
+      <img src="/images/tapak-suci.jpg" alt="" className="absolute inset-0 h-full w-full object-cover" />
       <div className="absolute inset-0 bg-black/55" />
       <div className="relative z-10 px-6 pt-16 text-center">
         <h1 className="text-[34px] font-bold uppercase">Sipedi Tapak Suci</h1>
